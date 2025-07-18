@@ -1,53 +1,53 @@
 {
   "name": "reactive-dot",
-  "description": "A reactive library for building Substrate front-ends",
-  "keywords": [
-    "substrate",
-    "polkadot",
-    "react"
-  ],
-  "homepage": "https://reactivedot.dev/",
-  "bugs": {
-    "url": "https://github.com/tien/reactive-dot/issues",
-    "email": "tien.nguyenkhac@icloud.com"
-  },
-  "license": "LGPL-3.0-or-later",
-  "author": "Tiến Nguyễn Khắc <tien.nguyenkhac@icloud.com> (https://tien.zone/)",
-  "repository": "github:tien/reactive-dot",
+  "version": "0.0.0",
   "private": true,
   "type": "module",
   "packageManager": "yarn@4.8.1",
-  "volta": {
-    "node": "22.15.0",
-    "yarn": "4.9.1"
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rotkonetworks/reactive-dot.git"
   },
-  "engines": {
-    "node": "22.x"
+  "homepage": "https://reactivedot.dev",
+  "bugs": "https://github.com/rotkonetworks/reactive-dot/issues",
+  "keywords": [
+    "blockchain",
+    "polkadot",
+    "polkadot-api",
+    "reactive"
+  ],
+  "scripts": {
+    "prepare": "husky",
+    "dev": "nx run-many -t dev -p @reactive-dot/docs @reactive-dot/example-*",
+    "build": "nx run-many -t build",
+    "lint": "nx run-many -t lint --max-warnings=0",
+    "typecheck": "nx run-many -t typecheck",
+    "test": "nx run-many -t test --coverage",
+    "preview-docs": "nx preview @reactive-dot/docs"
   },
   "workspaces": [
     "apps/*",
     "examples/*",
     "packages/*"
   ],
-  "scripts": {
-    "dev": "nx run-many -t dev",
-    "build": "nx run-many -t build",
-    "build:packages": "nx run-many -t build --projects='packages/*'",
-    "publish:packages": "yarn build:packages && scripts/publish.sh",
-    "lint": "nx run-many -t lint -- --max-warnings=0",
-    "test": "vitest",
-    "postinstall": "husky"
-  },
   "devDependencies": {
-    "@changesets/changelog-github": "^0.5.1",
-    "@changesets/cli": "^2.29.5",
-    "@commitlint/cli": "^19.8.1",
-    "@commitlint/config-conventional": "^19.8.1",
-    "@trivago/prettier-plugin-sort-imports": "^5.2.2",
-    "@vitest/coverage-v8": "3.2.4",
+    "@commitlint/cli": "^19.6.1",
+    "@commitlint/config-conventional": "^19.6.0",
+    "@types/node": "^22.10.7",
+    "@vitest/coverage-v8": "^3.2.4",
+    "happy-dom": "^16.6.0",
     "husky": "^9.1.7",
-    "nx": "^21.2.2",
-    "prettier": "^3.6.2",
-    "vitest": "^3.2.4"
+    "nx": "20.3.2",
+    "react": "^19.1.0",
+    "solid-js": "^1.8.0",
+    "typescript": "^5.8.3",
+    "vitest": "^3.2.4",
+    "vue": "^3.5.0"
+  },
+  "resolutions": {
+    "@types/node": "^22.10.7",
+    "eslint": "^9.20.0",
+    "typescript": "^5.8.3",
+    "typescript-eslint": "^8.20.0"
   }
 }

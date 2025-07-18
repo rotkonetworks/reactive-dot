@@ -5,6 +5,7 @@
   "include": [
     "packages/core",
     "packages/react",
+    "packages/solid",
     "packages/vue",
     "packages/utils"
   ]
